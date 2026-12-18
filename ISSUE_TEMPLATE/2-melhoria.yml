@@ -1,0 +1,37 @@
+name: Melhoria / tarefa
+description: Nova funcionalidade, ajuste ou débito técnico
+title: "[Melhoria] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: produto
+    attributes:
+      label: Produto
+      options: [Virtual Clínica, IPesquisa, Up Venda, Sigma Automação]
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema ou objetivo
+      description: O que precisa mudar e por quê
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+  - type: textarea
+    id: aceite
+    attributes:
+      label: Critérios de aceite
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      multiple: true
+      options: [Front, API, Banco de dados, Infra]

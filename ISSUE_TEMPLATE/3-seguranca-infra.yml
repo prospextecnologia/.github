@@ -1,0 +1,47 @@
+name: Segurança / infraestrutura
+description: Risco, vulnerabilidade ou ajuste de infraestrutura (AWS, Interserver)
+title: "[Infra] "
+labels: ["segurança", "infra"]
+body:
+  - type: dropdown
+    id: prioridade
+    attributes:
+      label: Prioridade
+      options: [Crítico, Atenção, Melhoria]
+    validations:
+      required: true
+  - type: input
+    id: recurso
+    attributes:
+      label: Recurso afetado
+      placeholder: ex. prospexti-mysql, windows_001, sg-730ee014
+    validations:
+      required: true
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: Evidência
+      description: O que foi observado e onde
+    validations:
+      required: true
+  - type: textarea
+    id: impacto
+    attributes:
+      label: Impacto
+    validations:
+      required: true
+  - type: textarea
+    id: correcao
+    attributes:
+      label: Correção
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: checkboxes
+    id: cuidados
+    attributes:
+      label: Cuidados
+      options:
+        - label: Testar em homologação antes de produção
+        - label: Precisa de janela de manutenção

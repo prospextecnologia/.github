@@ -1,0 +1,49 @@
+name: Bug
+description: Algo não funciona como deveria
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: produto
+    attributes:
+      label: Produto
+      options: [Virtual Clínica, IPesquisa, Up Venda, Sigma Automação]
+    validations:
+      required: true
+  - type: dropdown
+    id: ambiente
+    attributes:
+      label: Ambiente
+      options: [Produção, Homologação, Desenvolvimento]
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Acessar ...
+        2. Clicar em ...
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Resultado esperado x resultado atual
+    validations:
+      required: true
+  - type: input
+    id: cliente
+    attributes:
+      label: Cliente / empresa afetada
+  - type: textarea
+    id: evidencias
+    attributes:
+      label: Evidências (prints, logs, URL)
+  - type: dropdown
+    id: impacto
+    attributes:
+      label: Impacto
+      options: [Bloqueia o uso, Atrapalha mas tem contorno, Baixo]
+    validations:
+      required: true
