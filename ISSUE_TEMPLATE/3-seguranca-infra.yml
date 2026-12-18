@@ -14,7 +14,7 @@ body:
     id: recurso
     attributes:
       label: Recurso afetado
-      placeholder: ex. prospexti-mysql, windows_001, sg-730ee014
+      placeholder: ex. servidor, banco de dados, bucket, security group
     validations:
       required: true
   - type: textarea
